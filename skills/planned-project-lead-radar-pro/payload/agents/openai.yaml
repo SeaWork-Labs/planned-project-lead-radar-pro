@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: "保标·产建先机"
+display_name_en: "Early Project Lead Radar"
+short_description: "从采购意向及工程公告筛拟在建项目线索，保留阶段依据与原文，默认近30天首页"
+description: "从招标公告和采购意向中初筛拟建、在建、改扩建项目线索，提取地点、业主、阶段、行业关键词和原文入口。默认全国近30天第1页10条，以拟建/在建词组召回，先做早期信号清单，再按需核验或续页；分析默认近6个月并说明样本覆盖。不宣称拥有全量立项/环评/施工许可数据库，不把早期信号当确定项目或中标机会。"
+default_prompt: "使用 $planned-project-lead-radar（保标·产建先机）找拟建、在建或改扩建项目线索，默认查全国近30天第1页10条，区分采购意向和已发布工程公告，说明阶段证据、来源与待核验项；分析默认近6个月并披露样本范围。"
+examples_zh:
+  - "找全国近30天新建数据中心项目线索，先看第1页，区分采购意向、前期项目公告和已发布招标，保留来源及待核验项。"
+  - "查四川近30天拟建或改扩建医院项目，重点看医疗专项工程，说明是项目线索还是已形成采购公告。"
+  - "分析江苏拟在建项目相关招标线索，未指定时间时看近6个月，说明关键词范围、样本覆盖和未核验阶段。"
+examples_en:
+  - "Find nationwide leads for new data-center projects from the past 30 days, starting with page one; distinguish procurement intentions, early project notices and published tenders, and preserve sources and open questions."
+  - "Find planned or expansion hospital-project leads in Sichuan from the past 30 days, focusing on medical works; distinguish project leads from published procurements."
+  - "Analyze planned-project tender leads in Jiangsu, defaulting to six calendar months; disclose keyword scope, sample coverage and unverified stages."
+interface:
+  display_name: "保标·产建先机"
+  short_description: "从采购意向及工程公告筛拟在建项目线索，保留阶段依据与原文，默认近30天首页"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $planned-project-lead-radar（保标·产建先机）找拟建、在建或改扩建项目线索，默认查全国近30天第1页10条，区分采购意向和已发布工程公告，说明阶段证据、来源与待核验项；分析默认近6个月并披露样本范围。"
